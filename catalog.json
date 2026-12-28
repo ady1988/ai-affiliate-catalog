@@ -1,5 +1,5 @@
 {
-    "disclaimer": "Data hasil riset manual, bukan data live Shopee. Harga, voucher, stok, rating, dan jumlah terjual dapat berubah. Komisi affiliate belum dicek dan sengaja dikosongkan sampai terverifikasi dari sumber resmi.",
+    "disclaimer": "Data hasil riset manual dan verifikasi Shopee Affiliate, bukan data live Shopee. Harga, voucher, stok, rating, jumlah terjual, dan komisi dapat berubah. Komisi hanya diisi bila terverifikasi dari sumber resmi; link affiliate pribadi tidak dimasukkan ke katalog publik.",
     "products": [
         {
             "affiliateUrl": "",
@@ -76,9 +76,28 @@
             "soldAtLeast": true,
             "soldCount": 10000,
             "status": "riset"
+        },
+        {
+            "affiliateUrl": "",
+            "category": "Rumah Tangga",
+            "checkedAt": "2026-12-28",
+            "commissionPercent": 9,
+            "emoji": "\ud83d\udca1",
+            "id": "affiliate-lampu-sensor-gerak-seni-rumah-indonesia",
+            "name": "Lampu Sensor Gerak LED - Charger Magnet untuk Lemari & Kamar Kos, Pencahayaan Otomatis & Praktis",
+            "note": "Nama ringkas affiliate: Lampu Sensor Gerak LED Hemat Energi Praktis. Toko Seni Rumah Indonesia. Terverifikasi dari akun Shopee Affiliate Bahrul 28 Des 2026: harga affiliate Rp20.500, Komisi Xtra 9%, 111 kali dipromosikan. Halaman publik menampilkan Rp20.200 dengan voucher potongan Rp300 saat dicek. Link affiliate pribadi tidak dimasukkan ke katalog publik.",
+            "platform": "Shopee",
+            "priceMax": 20500,
+            "priceMin": 20200,
+            "productUrl": "https://shopee.co.id/product/1584521302/43359281364",
+            "rating": 4.8,
+            "reviewCount": 1600,
+            "soldAtLeast": true,
+            "soldCount": 7000,
+            "status": "terverifikasi-affiliate"
         }
     ],
     "schemaVersion": 1,
     "source": "Shopee",
-    "updatedAt": "2026-12-28T20:24:36+08:00"
+    "updatedAt": "2026-12-28T20:40:13+08:00"
 }

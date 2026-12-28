@@ -24,5 +24,5 @@ Setiap produk mencatat nama, kategori, platform, kisaran harga, jumlah terjual, 
 
 - Data ini hasil riset manual, **bukan data live Shopee**.
 - Harga, voucher, stok, rating, dan jumlah terjual dapat berubah. Verifikasi ulang sebelum membuat konten atau mempromosikan produk.
-- Komisi affiliate dan link affiliate pribadi sengaja dikosongkan sampai terverifikasi dari sumber resmi.
+- Komisi affiliate hanya diisi bila terverifikasi dari sumber resmi (misalnya halaman Shopee Affiliate); link affiliate pribadi tetap tidak dimasukkan ke katalog publik.
 - Repo ini hanya berisi data produk publik. Jangan masukkan data pribadi, password, token, atau link affiliate pribadi.
